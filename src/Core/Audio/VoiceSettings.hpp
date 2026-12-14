@@ -19,15 +19,15 @@ struct VoiceSettings
     QByteArray outputDevice;
     float inputGain = 1.0f;
     float outputVolume = 1.0f;
-    int vadThreshold = 100;
-    bool noiseSuppression = true;
-    bool rnnoiseVad = true;
-    bool automaticGainControl = true;
-    int opusApplication = OPUS_APPLICATION_VOIP;
-    int opusBitrateKbps = 64;
-    int opusComplexity = 5;
-    int opusSignalType = OPUS_SIGNAL_VOICE;
-    bool opusFec = true;
+    int vadThreshold = 0;
+    bool noiseSuppression = false;
+    bool rnnoiseVad = false;
+    bool automaticGainControl = false;
+    int opusApplication = OPUS_APPLICATION_AUDIO;
+    int opusBitrateKbps = 510;
+    int opusComplexity = 10;
+    int opusSignalType = OPUS_SIGNAL_MUSIC;
+    bool opusFec = false;
     int opusPacketLossPercent = 0;
     bool joinLeaveSounds = true;
 
